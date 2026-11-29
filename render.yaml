@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ashraf-youtube-engine
+    runtime: docker
+    plan: free
+    autoDeploy: true
